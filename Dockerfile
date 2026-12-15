@@ -12,8 +12,8 @@
 # a committed self-signed TLS cert that httpolyglot reads at boot --
 # we include that same cert in our image via the git clone.
 
-# Pin upstream to a known-good commit (2026-11-05, package version 2.2.62). Bump as needed.
-ARG MIROTALK_REF=be5e6fd980da1fce335ab95028cc17e1b0567d63
+# Pin upstream to a known-good commit (2026-12-07, package version 2.3.96). Bump as needed.
+ARG MIROTALK_REF=928bff08ac44191ceea8b168f7075244b3d7c9c9
 
 # ------------------------------------------------------------ builder
 # Clone + install npm deps in a throwaway stage so the final image
